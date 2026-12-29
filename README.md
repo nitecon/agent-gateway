@@ -1,5 +1,9 @@
 # agent-gateway
 
+> **Deprecated and unsupported:** This repository has been superseded by [amux](https://github.com/nitecon/amux). All functionality worth retaining has migrated to amux. agent-gateway is no longer maintained or supported; no further features, bug fixes, or security updates will be provided. Use amux for ongoing development and support.
+>
+> The documentation below is retained for historical reference.
+
 Communication hub for AI agents. Provides standardized APIs for Discord, Slack, email, and other channels.
 
 AI agents (Claude, Gemini, Codex, etc.) often run unattended for extended periods. agent-gateway gives them a persistent communication layer -- each project gets its own channel, messages are persisted in SQLite, and multiple agent sessions across different machines share the same channel.
